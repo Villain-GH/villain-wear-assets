@@ -1,16 +1,21 @@
 # Villain Wear Assets
 
-Drop-in mesh retargeting pack (`villain-wear-meshpatch/`) and wear styles (`villain-wear-styles.tsv`) for **Villain Wear** on PengVIn.
+Drop-in asset pack for **Villain Wear** (PengVIn & Vodka):
+- `villain-wear-meshpatch/` — mesh retargeting pack
+- `villain-wear-styles.tsv` — wear styles
+- `villain-wear-captures-cutout/` — 6,805 SFW background-stripped card captures across 11 characters
 
-## Stupid-Easy Install
+## Install (PengVIn / Linux)
 
-Drop `villain-wear-meshpatch/` and `villain-wear-styles.tsv` straight into your PengVIn `/mods` folder (`~/.local/share/PengVIn/mods/`):
+Drop `villain-wear-meshpatch/`, `villain-wear-styles.tsv`, and `villain-wear-captures-cutout/` straight into your PengVIn `/mods` folder (`~/.local/share/PengVIn/mods/`):
 
 ```bash
 mkdir -p ~/.local/share/PengVIn/mods
-cp -r villain-wear-meshpatch villain-wear-styles.tsv ~/.local/share/PengVIn/mods/
+cp -r villain-wear-meshpatch villain-wear-styles.tsv villain-wear-captures-cutout ~/.local/share/PengVIn/mods/
 ```
 
 (Also works if placed in `~/.local/share/PengVIn/saves/villain-wear/` or your custom `title.mods` / `title.villain_wear_dir` folder.)
 
-Restart PengVIn — male-rig fursuits, masks, gloves, and paws automatically retarget to Lucia's female rig.
+## Install (Vodka / Windows)
+
+Run `download-assets.bat` from [Vodka-Villain-Wear](https://github.com/Villain-GH/Vodka-Villain-Wear) — or copy `villain-wear-meshpatch/`, `villain-wear-styles.tsv`, and `villain-wear-captures-cutout/` beside `winmm.dll` in your Vodka `bin/` folder.
