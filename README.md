@@ -3,7 +3,7 @@
 Drop-in asset pack for **Villain Wear** (PengVIn & Vodka):
 - `villain-wear-meshpatch/` — mesh retargeting pack
 - `villain-wear-styles.tsv` — wear styles
-- `villain-wear-captures-cutout/` — 6,805 SFW background-stripped card captures across 11 characters
+- `villain-wear-captures-cutout/`: 14,436 SFW background-stripped card captures across 13 characters, in two parts (`cards.pack`, `cards.1.pack`) under GitHub's file limit
 
 ## Install (PengVIn / Linux)
 
