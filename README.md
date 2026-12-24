@@ -1,3 +1,5 @@
+<p align="right"><a href="https://ko-fi.com/villaininthisgame"><img src="https://img.shields.io/badge/support%20me-1f1f2e?style=for-the-badge&logo=kofi&logoColor=ff5e5b" alt="Support me on Ko-fi"></a></p>
+
 # Villain Wear Assets
 
 Drop-in asset pack for **Villain Wear** (PengVIn & Vodka):
